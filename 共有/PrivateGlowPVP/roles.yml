@@ -1,0 +1,653 @@
+# 役職バランス設定。秒数は小数も可。levelはゲーム内の段階（6=VI）。
+# damageは体力値（2=♡1）、heal-heartsはハート数。
+# 保存後、ロビーで /pvpgame rolesreload （OP専用）。試合中は変更不可。
+# enabled: false にすると役職選択画面で非表示・選択済みでも発動不可になります。
+# 設定ミスがあると再読み込みを拒否し、以前の設定を維持します。
+high-tension:
+  enabled: true
+  right-cooldown-seconds: 25
+  left-cooldown-seconds: 25
+  speed-duration-seconds: 5
+  jump-duration-seconds: 5
+  speed-level: 6
+  jump-level: 9
+teleporter:
+  enabled: true
+  placement-cooldown-seconds: 5
+  teleport-cooldown-seconds: 60
+  short-range-blocks: 8
+  damage-radius-blocks: 2
+  damage: 4
+  buff-duration-seconds: 15
+  speed-level: 2
+  bow-speed-bonus-percent: 30
+  reveal-radius-blocks: 3
+gunman:
+  enabled: true
+  cooldown-seconds: 90
+  duration-seconds: 15
+  shot-cooldown-seconds: 0.5
+  damage: 3
+  charge-seconds: 0.2
+  shot-interval-revision: 1
+enchanter:
+  enabled: true
+  cooldown-seconds: 13
+  size-charge-seconds: 2
+  damage-charge-seconds: 3
+healer:
+  enabled: true
+  cooldown-seconds: 120
+  heal-hearts: 2
+  buff-duration-seconds: 5
+  bow-speed-bonus-percent: 30
+  max-potions: 2
+sniper:
+  enabled: true
+  range-blocks: 200
+  minimum-range-blocks: 20
+  damage: 6
+  success-cooldown-seconds: 5
+  failure-cooldown-seconds: 15
+  failure-glow-seconds: 3
+sonar:
+  enabled: true
+  cooldown-seconds: 30
+  radius-blocks: 50
+  duration-seconds: 5
+  blindness-seconds: 2
+  yellow-health-hearts: 6
+  red-health-hearts: 4
+  hit-cooldown-reduction-seconds: 2
+thief:
+  enabled: true
+  cooldown-seconds: 3
+magician:
+  enabled: true
+  right-cooldown-seconds: 20
+  left-cooldown-seconds: 150
+  transform-interval-seconds: 25
+appraiser:
+  enabled: true
+merchant:
+  enabled: true
+  cooldown-seconds: 45
+  rarity-2-price: 5
+  rarity-3-price: 15
+  rarity-4-price: 30
+  arrow-upgrade-price: 40
+berserker:
+  enabled: true
+  kill-heal-multiplier: 2
+  duration-seconds: 30
+  bow-speed-bonus-percent: 80
+  speed-level: 4
+stuntman:
+  enabled: true
+  cooldown-seconds: 45
+  launch-speed: 3.5
+  minimum-upward-speed: 1.2
+  slow-falling-seconds: 5
+  glow-seconds: 3
+  resistance-level: 1
+glutton:
+  enabled: true
+  health-hearts: 2
+  absorption-hearts: 8
+  absorption-per-kill-hearts: 2
+  reveal-health-hearts: 4
+  steak-heal-hearts: 4
+ripper:
+  enabled: true
+  cooldown-seconds: 15
+  fog-duration-seconds: 20
+  trail-duration-seconds: 20
+  radius-blocks: 2
+  speed-level: 2
+  invisibility-delay-seconds: 5
+  invisibility-linger-seconds: 1.5
+trapper:
+  enabled: true
+  cooldown-seconds: 60
+  teleport-cooldown-seconds: 30
+  radius-blocks: 3.0
+  heal-hearts: 2
+  bow-speed-bonus-percent: 30
+  buff-duration-seconds: 20
+  slowness-level: 4
+  slow-duration-seconds: 3
+  blindness-seconds: 3
+  behind-distance-blocks: 1.5
+  orange-max-traps: 2
+  green-max-traps: 2
+  blue-max-traps: 2
+  purple-max-traps: 3
+  reveal-seconds: 5
+  placement-lock-seconds: 2
+  switch-cooldown-seconds: 5
+bomber:
+  enabled: true
+  cooldown-seconds: 0
+  max-bombs: 4
+  blast-range-blocks: 3
+  damage: 4
+  self-damage-enabled: true
+  blast-width-blocks: 1.0
+  horizontal-range-blocks: 5
+tarzan:
+  enabled: true
+  cooldown-seconds: 25
+  duration-seconds: 10
+  landing-height-blocks: 12
+  radius-blocks: 5
+  debuff-seconds: 2
+  slowness-level: 4
+  jump-strength-fraction: 0.5
+  wall-detection-blocks: 0.7
+  wall-jump-upward-speed: 0.48
+  wall-jump-interval-seconds: 0.2
+  wall-horizontal-speed: 0.38
+hawk:
+  enabled: true
+  cooldown-seconds: 25
+  camera-height-blocks: 15
+  speed-level: 2
+  resistance-level: 1
+  buff-seconds: 10
+  bow-speed-bonus-percent: 30
+  focus-seconds: 2
+  tracking-seconds: 20
+  tracking-range-blocks: 100
+  tracking-speed-level: 3
+  tracking-jump-level: 4
+  tracking-buff-seconds: 10
+  scope-half-angle-degrees: 5
+  focus-decay-rate: 0.3333333333333333
+  focus-decay-revision: 1
+collector:
+  enabled: true
+  speed-tier-1-level: 1
+  speed-tier-2-level: 2
+  speed-tier-3-level: 3
+  jump-tier-1-level: 1
+  jump-tier-2-level: 2
+  jump-tier-3-level: 3
+  glass-tier-1-bonus-percent: 20
+  glass-tier-2-bonus-percent: 30
+  glass-tier-3-bonus-percent: 40
+  double-jump-tier-1-cooldown-seconds: 30
+  double-jump-tier-2-cooldown-seconds: 25
+  double-jump-tier-3-cooldown-seconds: 20
+  dark-arrow-tier-1-cooldown-seconds: 30
+  dark-arrow-tier-2-cooldown-seconds: 15
+  dark-arrow-blindness-seconds: 2
+  freeze-arrow-tier-1-cooldown-seconds: 30
+  freeze-arrow-tier-2-cooldown-seconds: 15
+  freeze-arrow-duration-seconds: 3
+  freeze-arrow-slowness-level: 3
+  smoke-cooldown-seconds: 45
+  smoke-tier-1-duration-seconds: 5
+  smoke-tier-2-duration-seconds: 7
+  blind-trap-cooldown-seconds: 45
+  blind-trap-blindness-seconds: 5
+  blind-trap-glow-seconds: 5
+  teleport-trap-cooldown-seconds: 90
+  teleport-trap-behind-blocks: 1.5
+  elixir-charge-seconds: 2
+  elixir-absorption-hearts: 2
+  back-shield-width-blocks: 2
+  back-shield-height-blocks: 2
+  back-shield-durability-hits: 3
+  back-shield-respawn-seconds: 45
+  appraisal-update-seconds: 1
+  smoke-escape-health-hearts: 4
+  smoke-escape-invisibility-seconds: 5
+  smoke-escape-speed-level: 5
+  smoke-escape-speed-seconds: 5
+  emergency-health-hearts: 3
+  emergency-upward-speed: 2.5
+  flash-range-blocks: 8
+  flash-cooldown-seconds: 45
+  frost-ball-cooldown-seconds: 30
+  frost-ball-duration-seconds: 7
+  frost-ball-slowness-level: 5
+  frost-ball-jump-strength-fraction: 0.25
+  frost-ball-speed: 1.6
+  dark-passive-blindness-seconds: 3
+  dark-passive-target-cooldown-seconds: 15
+  jump-dash-tier-1-cooldown-seconds: 20
+  jump-dash-tier-2-cooldown-seconds: 15
+  jump-dash-tier-3-cooldown-seconds: 10
+  recipes:
+    speed:
+      tier-1: 2
+      tier-2: 3
+      tier-3: 4
+    jump:
+      tier-1: 2
+      tier-2: 3
+      tier-3: 4
+    glass:
+      tier-1: 1
+      tier-2: 2
+      tier-3: 3
+    double-jump:
+      tier-1: 1
+      tier-2: 2
+      tier-3: 3
+    jump-dash:
+      tier-1: 1
+      tier-2: 2
+      tier-3: 3
+    freeze-arrow:
+      tier-1: 2
+      tier-2: 3
+    smoke:
+      tier-1: 2
+      tier-2: 3
+    flash:
+      count: 2
+    back-shield:
+      count: 2
+    appraisal:
+      count: 2
+    dark-passive:
+      count: 3
+    frost-ball:
+      freeze-gun: 2
+      dark-ball: 1
+    blind-trap:
+      sticky-trap: 2
+      dark-ball: 2
+    teleport-trap:
+      sticky-trap: 2
+      teleport-box: 1
+    elixir:
+      shield-battery: 2
+      healing: 1
+    smoke-escape:
+      magic-smoke: 2
+      speed-medicine: 2
+    emergency:
+      flash: 1
+      bandage: 1
+      jump-bed: 1
+undead:
+  enabled: true
+  tier-0-hunger: 2.0
+  tier-0-heal-hearts: 0
+  tier-1-hunger: 2.5
+  tier-1-heal-hearts: 0.5
+  tier-2-hunger: 3.0
+  tier-2-heal-hearts: 1
+  tier-3-hunger: 4.5
+  tier-3-heal-hearts: 1.5
+  tier-4-hunger: 6.5
+  tier-4-heal-hearts: 2
+  tier-5-hunger: 7.5
+  tier-5-heal-hearts: 2.5
+  tier-6-hunger: 10
+  tier-6-heal-hearts: 3.5
+laser:
+  enabled: true
+  arrow-cost: 10
+  charge-seconds: 2
+  duration-seconds: 5
+  range-blocks: 15
+  hit-interval-seconds: 0.3
+  damage-hearts: 1
+  slowness-level: 3
+  cooldown-seconds: 45
+eskimo:
+  enabled: true
+  cooldown-seconds: 45
+  interval-seconds: 1
+  hunger-icons: 1
+  damage: 1
+  enhanced-cooldown-percent: 50
+hacker:
+  enabled: true
+  flight-seconds: 2
+  flight-cooldown-seconds: 150
+  hack-cooldown-seconds: 35
+  range-blocks: 5
+  steal-arrows: 5
+  reveal-seconds: 3
+  block-disable-seconds: 20
+  block-cooldown-seconds: 35
+  block-max-connected: 2048
+  hack-damage: 4
+yeti:
+  enabled: true
+  max-snowballs: 12
+  recharge-seconds: 3
+  first-decay-seconds: 8
+  next-decay-seconds: 10
+  lock-seconds: 1
+  lock-interval-seconds: 4
+  freeze-seconds: 2
+  bow-slow-percent: 20
+  cooldown-penalty-percent: 10
+minds-eye:
+  enabled: true
+  left-cooldown-seconds: 10
+  right-cooldown-seconds: 40
+  radius-blocks: 15
+  reveal-seconds: 5
+  hurt-reveal-seconds: 3
+  sight-seconds: 8
+  push-radius-blocks: 6
+  push-strength: 1.5
+  bow-speed-bonus-percent: 10
+  bow-walk-bonus-percent: 30
+  noise-radius-blocks: 20
+  noise-reveal-seconds: 2
+  arrow-reveal-seconds: 3
+  arrow-threat-angle-degrees: 15
+gambler:
+  enabled: true
+  arrow-cost: 5
+  win-percent: 12
+  spin-seconds: 2
+  duration-seconds: 25
+  speed-level: 4
+  bow-speed-bonus-percent: 40
+  bow-walk-bonus-percent: 25
+  reveal-radius-blocks: 30
+  win-cooldown-seconds: 50
+  loss-cooldown-seconds: 5
+impostor:
+  enabled: true
+  stay-seconds: 5
+  cooldown-seconds: 25
+  penalty-seconds: 5
+  o2-radius-blocks: 10
+  o2-duration-seconds: 50
+  o2-cooldown-seconds: 65
+  silence-radius-blocks: 7
+  silence-duration-seconds: 15
+  silence-cooldown-seconds: 50
+  lock-range-blocks: 7
+  lock-duration-seconds: 2
+  lock-cooldown-seconds: 30
+crow:
+  enabled: true
+  arrow-cost: 6
+  arrow-refund: 6
+  cooldown-seconds: 2
+tackler:
+  enabled: true
+  speed-level: 3
+  cooldown-seconds: 8
+  knockback-strength: 1.8
+  upward-strength: 0.35
+  collision-window-seconds: 1.5
+  slowness-level: 1
+  slow-seconds: 5
+  dash-cooldown-seconds: 8
+  dash-strength: 1.5
+  max-stocks: 2
+echo:
+  enabled: true
+  arrow-cost: 1
+  preview-ticks: 80
+nautilus:
+  enabled: true
+  cooldown-seconds: 15
+  self-pull-strength: 1.7
+  target-pull-strength: 1.5
+  self-pull-seconds: 10.0
+  arrival-upward-speed: 0.36
+  target-distance-speed-scale: 0.035
+  target-pull-max-speed: 3.5
+  target-min-charge-fraction: 0.1
+  target-stop-distance-blocks: 1.5
+  target-pull-max-seconds: 5
+guardman:
+  enabled: true
+  cooldown-seconds: 25
+  debuff-seconds: 6
+  slowness-level: 1
+  enhanced-cooldown-percent: 50
+  moving-speed-blocks-per-second: 5
+  moving-duration-seconds: 4
+  moving-max-bounces: 3
+  moving-crush-damage: 3
+  moving-crush-blindness-seconds: 3
+rusher:
+  enabled: true
+  cooldown-seconds: 25
+  window-seconds: 4
+  max-blinks: 3
+  range-blocks: 4
+  blindness-seconds: 1
+  flash-seconds: 0.35
+  flash-fade-seconds: 2
+  flash-cooldown-divisor: 3
+shotgun:
+  enabled: true
+  damage-hearts: 3
+  held-slow-percent: 40
+  shot-cooldown-seconds: 2
+reloader:
+  enabled: true
+  return-chance-percent: 30
+  misses-for-buff: 3
+  bow-speed-bonus-percent: 80
+catalyst:
+  enabled: true
+  max-domains: 2
+  duration-seconds: 60
+  radius-blocks: 7
+  placement-range-blocks: 5
+  darkness-seconds: 10.0
+  death-resonance: 5
+  growth-resonance: 3
+  beam-resonance: 10
+  beam-reward: 3
+  max-beams: 3
+  arrow-cost: 1
+  beam-cooldown-seconds: 10
+mad-scientist:
+  enabled: true
+  summon-cooldown-seconds: 50
+  max-mobs: 3
+  basic-meat: 20
+  skeleton-meat: 30
+  jockey-meat: 10
+  rabbit-detect-radius-blocks: 40
+  rabbit-hit-interval-seconds: 3
+  vex-lifetime-seconds: 45
+  vex-hit-interval-seconds: 3
+  vex-blindness-seconds: 3
+  goat-detect-radius-blocks: 8
+  goat-reveal-cooldown-seconds: 5
+  goat-glow-seconds: 5
+  goat-hit-interval-seconds: 3
+  goat-damage-hearts: 1.5
+  spider-duration-seconds: 3
+  spider-slowness-level: 2
+  spider-bow-reduction-percent: 20
+  spider-jump-reduction-percent: 15
+  spider-range-blocks: 15
+  spider-shot-interval-seconds: 3
+  spider-death-radius-blocks: 5
+  parrot-range-blocks: 25
+  parrot-detect-radius-blocks: 7
+  parrot-orbit-seconds: 6
+  guard-follow-radius-blocks: 10
+  guard-shield-hits: 3
+  guard-shield-respawn-seconds: 45
+  skeleton-health-hearts: 5
+  enhanced-health-hearts: 5
+  skeleton-damage-hearts: 0.5
+  skeleton-shot-seconds: 3
+  quick-skeleton-shot-seconds: 1.5
+  rabbit-movement-speed-multiplier: 1.7
+  quick-skeleton-aim-spread-degrees: 5
+  skeleton-detect-radius-blocks: 15
+  movement-slow-percent: 30
+  bow-slow-percent: 10
+  recall-cooldown-seconds: 30
+  allay-meat: 20
+  horse-meat: 30
+  golem-meat: 30
+  turtle-meat: 10
+  death-glow-seconds: 7
+  death-bow-slow-seconds: 10
+  death-bow-slow-percent: 20
+  death-hunger-points: 6
+  goat-extra-health-hearts: 3
+  allay-debuff-seconds: 7
+  golem-interval-seconds: 20
+  golem-radius-blocks: 6
+  golem-low-health-hearts: 5
+  allay-follow-side-blocks: 0.9
+  allay-follow-height-blocks: 0.35
+  health-hearts:
+    rabbit: 0
+    vex: 0
+    goat: 0
+    spider: 0
+    parrot: 0
+    guard: 0
+    skeleton: 0
+    enhanced: 0
+    quick: 0
+    large: 0
+    bounce: 0
+    hook: 0
+    allay: 0
+    horse: 0
+    golem: 0
+    turtle: 0
+traveler:
+  enabled: true
+  duration-seconds: 3
+  range-blocks: 20
+  max-stocks: 2
+  recharge-seconds: 25
+  slash-range-blocks: 3
+  slash-damage: 4
+  reveal-range-blocks: 20
+  movement-speed-multiplier: 3
+  charge-seconds: 1.5
+  minimum-range-blocks: 1
+  landing-adjust-radius-blocks: 1
+  blink-reveal-radius-blocks: 30
+trickster:
+  enabled: true
+  arrow-cost: 5
+  cooldown-seconds: 5
+  clone-seconds: 25
+  blindness-seconds: 3
+  explosion-radius-blocks: 3
+  explosion-damage: 2
+  slowness-level: 2
+  slowness-seconds: 3
+  passive-health-hearts: 3
+  passive-cooldown-seconds: 150
+  invisibility-seconds: 2
+  passive-clone-seconds: 15
+  max-clones: 5
+swapper:
+  enabled: true
+  arrow-cooldown-seconds: 5
+  mark-cooldown-seconds: 25
+chain:
+  enabled: true
+  cooldown-seconds: 15
+  arrow-cost: 2
+  range-blocks: 20
+  duration-seconds: 4
+  enhanced-duration-seconds: 10
+  hit-radius-blocks: 0.12
+  enhanced-hit-radius-blocks: 0.65
+  knockback-strength: 0.6
+glacier:
+  enabled: true
+  health-reduction-hearts: 3.0
+  speed-level: 2
+  speed-seconds: 5
+  field-radius-blocks: 6
+  field-seconds: 8
+  slowness-level: 2
+  bow-slow-percent: 20
+  recharge-percent-per-second: 1
+  hit-gain-percent: 5
+  hurt-gain-percent-per-heart: 0.5
+  self-break-gauge-percent: 15
+ninja:
+  enabled: true
+  maximum-charge-seconds: 10
+  charge-slowness-level: 4
+  dash-speed-level: 4
+  dash-seconds-per-charge-second: 1
+  cooldown-seconds-per-charge-second: 3
+  maximum-cooldown-seconds: 30
+assassin:
+  enabled: true
+  cooldown-seconds: 45
+  half-duration-seconds: 30
+  invisibility-seconds: 5
+  speed-level: 2
+  bow-speed-bonus-percent: 200
+  smoke-cooldown-seconds: 30
+mechanic:
+  enabled: true
+  health-hearts: 6
+  scale: 0.8
+  summon-cooldown-seconds: 15
+  control-cooldown-seconds: 40
+  destroyed-cooldown-seconds: 60
+  body-damage-cap-hearts: 1
+  explosion-delay-seconds: 2
+  explosion-radius-blocks: 10
+  damage-radius-blocks: 4
+  explosion-damage: 4
+  glow-seconds: 15
+  slowness-level: 2
+  slowness-seconds: 6
+  control-speed-percent: 15
+bow-controls-revision: 1
+seeker:
+  enabled: true
+  charge-seconds: 1.5
+  lock-range-blocks: 40
+  lock-seconds: 60
+  arrow-cost: 1
+  arrow-damage-hearts: 3
+  arrow-range-blocks: 40
+  arrow-speed-blocks-per-tick: 1.5
+  arrow-lifetime-seconds: 5
+  homing-strength: 0.08
+  beam-arrow-cost: 1
+  beam-damage-hearts: 2
+  beam-cooldown-seconds: 10
+  max-locks: 5
+chameleon:
+  enabled: true
+  touch-range-blocks: 4
+  disguise-seconds: 20
+  disguise-cooldown-seconds: 10
+  link-range-blocks: 12
+  link-seconds: 30
+  link-cooldown-seconds: 20
+  knockback-strength: 0.7
+  knockback-upward: 0.15
+  movement-tolerance-blocks: 0.15
+necromancer:
+  enabled: true
+  movement-slow-percent: 30
+  max-souls: 4
+  soul-cost: 1
+  meat-cost: 20
+  max-mobs: 4
+  health-hearts: 10
+  damage-hearts: 1
+  lifetime-seconds: 60
+  variant-chance-percent: 20
+  detect-radius-blocks: 40
+  attack-interval-seconds: 1
+  husk-hunger-icons: 3
+  villager-arrow-steal: 3

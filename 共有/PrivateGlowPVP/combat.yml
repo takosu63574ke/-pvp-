@@ -1,0 +1,33 @@
+# 共通戦闘設定。heartsは♡の数、percentは％。
+# ロビーで /pvpgame combatreload またはサーバー再起動で反映。
+hit-growth:
+  enabled: true
+  hits-per-reward: 4
+  health-max-rewards: 2
+  bow-max-rewards: 2
+  health-chance-percent: 50
+  max-health-hearts: 1
+  absorption-hearts: 1
+  heal-hearts: 0
+  bow-speed-percent: 10
+  notify: true
+  effects:
+    enabled: true
+    duration-seconds: 3
+    sound-enabled: true
+kill-heal:
+  enabled: true
+  hearts: 2
+bow-charge:
+  enabled: true
+  stage-1-damage: 2
+  stage-2-damage: 3
+  stage-3-damage: 5
+  stage-4-damage: 8
+  stage-2-progress: 0.25
+  stage-3-progress: 0.5
+  stage-4-progress: 1
+kill-effect:
+  enabled: true
+# バーサーカーは上記回復量にroles.ymlの倍率を掛けます。
+# グラトニー固有の撃破時衝撃吸収回復には影響しません。

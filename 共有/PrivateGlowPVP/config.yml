@@ -1,0 +1,336 @@
+maps:
+  map1:
+    world: world
+    min-x: -234
+    max-x: -91
+    min-z: 137
+    max-z: 278
+    refill-seconds: 120
+    chests:
+    - world,-114,-57,261
+    - world,-119,-56,244
+    - world,-118,-57,212
+    - world,-116,-52,241
+    - world,-92,-49,277
+    - world,-114,-50,158
+    - world,-119,-56,164
+    - world,-113,-56,156
+    - world,-160,-57,144
+    - world,-152,-57,174
+    - world,-161,-44,184
+    - world,-158,-39,205
+    - world,-158,-57,206
+    - world,-151,-56,239
+    - world,-156,-56,265
+    - world,-134,-57,266
+    - world,-133,-52,278
+    - world,-184,-38,151
+    - world,-196,-50,159
+    - world,-208,-41,148
+    - world,-234,-39,137
+    - world,-207,-57,183
+    - world,-206,-48,239
+    - world,-224,-57,239
+    - world,-226,-57,215
+    - world,-225,-57,265
+    - world,-184,-57,242
+    - world,-193,-57,261
+    - world,-183,-57,193
+    - world,-173,-41,242
+    - world,-217,-57,256
+    - world,-94,-57,194
+    - world,-105,-57,207
+    - world,-186,-57,226
+    - world,-206,-52,197
+    - world,-234,-57,278
+    - world,-89,-58,373
+    - world,-138,-48,206
+    game-seconds: 900
+    hatch-count: 4
+  map2:
+    world: world
+    min-x: -116
+    max-x: -37
+    min-z: 371
+    max-z: 450
+    refill-seconds: 60
+    chests:
+    - world,-80,-27,382
+    - world,-108,-45,375
+    - world,-76,-43,371
+    - world,-73,-43,371
+    - world,-38,-53,372
+    - world,-38,-59,372
+    - world,-53,-59,371
+    - world,-68,-59,371
+    - world,-110,-45,392
+    - world,-95,-53,381
+    - world,-113,-58,398
+    - world,-113,-53,398
+    - world,-103,-53,397
+    - world,-103,-58,405
+    - world,-80,-43,415
+    - world,-37,-27,410
+    - world,-38,-59,420
+    - world,-51,-59,449
+    - world,-77,-52,440
+    - world,-92,-44,444
+    - world,-96,-27,450
+    - world,-76,-51,410
+    - world,-74,-58,413
+    - world,-84,-48,450
+    - world,-79,-50,372
+    - world,-85,-59,371
+    - world,-37,-50,450
+    - world,-89,-58,373
+    hatch-count: 4
+    game-seconds: 900
+  map3:
+    world: world
+    min-x: -365
+    max-x: -45
+    min-z: 619
+    max-z: 939
+    refill-seconds: 120
+lobby:
+  world: world
+  x: -31.0
+  y: 4.0
+  z: 48.0
+pending-lobby:
+  f101f26b-b333-459e-815b-6fafb8648aa9: true
+  826c0615-6623-48e3-9b15-509624372520: true
+  52bedd06-d9a4-438b-b835-b5774e91f932: true
+  8511c55d-a20a-455f-bb41-a2a31df662c6: true
+selected-map: map2
+pending-lobby-role:
+  f101f26b-b333-459e-815b-6fafb8648aa9: participant
+  826c0615-6623-48e3-9b15-509624372520: participant
+  52bedd06-d9a4-438b-b835-b5774e91f932: participant
+  8511c55d-a20a-455f-bb41-a2a31df662c6: participant
+skill-selections:
+  8f1060f3-3154-4491-8bdc-9c1e0c5460ac:
+    role: SEEKER
+    perk: graceful-escape
+    ultimate: predation
+  e826cae7-45e8-48a8-9ec1-ca52915496e6:
+    role: NINJA
+    ultimate: sniper
+    perk: smell
+  3d845810-4444-47d7-bb0a-8b385c793880:
+    perk: bring-in
+    ultimate: sniper
+    role: ENCHANT
+  826c0615-6623-48e3-9b15-509624372520:
+    role: STUNT
+    perk: smart-landing
+  6d0ab4b7-a227-44e7-9c6f-231d15598bcf:
+    role: COLLECTOR
+    perk: wind-child
+    ultimate: duel
+  8511c55d-a20a-455f-bb41-a2a31df662c6:
+    role: HIGH
+    ultimate: iai
+  e28b5794-2eca-4a9d-817a-f014d12fc45c:
+    role: GAMBLER
+    perk: prepared
+  52bedd06-d9a4-438b-b835-b5774e91f932:
+    role: IMPOSTOR
+    perk: spoiled
+    ultimate: slash
+  0f075af9-b9fd-4167-aa83-346792968561:
+    role: HIGH
+  3b9f5c98-3032-46e1-9b10-fb9f9139fa9c:
+    perk: bring-in
+    role: GAMBLER
+    ultimate: iai
+  a7841450-5ba3-4da5-839f-7984732060a9:
+    role: MAGIC
+    ultimate: sniper
+    perk: quick-hands
+  05e63b50-33f4-475c-a593-029c856142de:
+    perk: good-breathing
+    role: TELEPORT
+    ultimate: sniper
+  f101f26b-b333-459e-815b-6fafb8648aa9:
+    perk: recycle
+    role: OMAKASE
+  251b37b3-0776-45e5-a6cb-0f20153cae08:
+    perk: tailwind
+    role: OMAKASE
+    ultimate: slash
+  f47671e4-6bbc-4e23-8d97-ae8025ee34fc:
+    role: OMAKASE
+    perk: spoiled
+    ultimate: iai
+  1933c220-0249-4f29-84a0-7e4588db646a:
+    role: STUNT
+    perk: spoiled
+    ultimate: slash
+  fcfc6478-be07-47a9-b45e-5c35a352b67d:
+    role: NAUTILUS
+    perk: prepared
+  8056d096-f96e-416f-9c4b-cdb484fdbfd4:
+    role: LASER
+  e1e97222-993f-420b-8582-c2c519ffffc3:
+    perk: sticky-fingers
+    role: UNDEAD
+    ultimate: slash
+starting-layouts:
+  8f1060f3-3154-4491-8bdc-9c1e0c5460ac:
+    slots:
+    - 0
+    - 3
+    - 2
+    - 1
+  e826cae7-45e8-48a8-9ec1-ca52915496e6:
+    slots:
+    - 0
+    - 2
+    - 9
+    - 1
+  3d845810-4444-47d7-bb0a-8b385c793880:
+    slots:
+    - 0
+    - 3
+    - 2
+    - 1
+  e28b5794-2eca-4a9d-817a-f014d12fc45c:
+    slots:
+    - 0
+    - 2
+    - 3
+    - 1
+  826c0615-6623-48e3-9b15-509624372520:
+    slots:
+    - 0
+    - 1
+    - 8
+    - 2
+  f101f26b-b333-459e-815b-6fafb8648aa9:
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+  251b37b3-0776-45e5-a6cb-0f20153cae08:
+    slots:
+    - 0
+    - 2
+    - 29
+    - 1
+  1933c220-0249-4f29-84a0-7e4588db646a:
+    slots:
+    - 0
+    - 1
+    - 27
+    - 2
+  f47671e4-6bbc-4e23-8d97-ae8025ee34fc:
+    slots:
+    - 0
+    - 6
+    - 7
+    - 5
+  a7841450-5ba3-4da5-839f-7984732060a9:
+    slots:
+    - 0
+    - 1
+    - 9
+    - 2
+  52bedd06-d9a4-438b-b835-b5774e91f932:
+    slots:
+    - 0
+    - 2
+    - 27
+    - 1
+  0f075af9-b9fd-4167-aa83-346792968561:
+    slots:
+    - 2
+    - 1
+    - 0
+    - 3
+  e1e97222-993f-420b-8582-c2c519ffffc3:
+    slots:
+    - 2
+    - 1
+    - 0
+    - 3
+cooldown-hud:
+  enabled: true
+  custom-icons: true
+random-role-mode: false
+player-settings:
+  8f1060f3-3154-4491-8bdc-9c1e0c5460ac:
+    chest-glow: false
+  e826cae7-45e8-48a8-9ec1-ca52915496e6:
+    chest-glow: false
+  f101f26b-b333-459e-815b-6fafb8648aa9:
+    chest-glow: true
+  251b37b3-0776-45e5-a6cb-0f20153cae08:
+    chest-glow: true
+  826c0615-6623-48e3-9b15-509624372520:
+    chest-glow: true
+  f47671e4-6bbc-4e23-8d97-ae8025ee34fc:
+    chest-glow: true
+  8056d096-f96e-416f-9c4b-cdb484fdbfd4:
+    chest-glow: true
+  1933c220-0249-4f29-84a0-7e4588db646a:
+    chest-glow: true
+victories:
+  826c0615-6623-48e3-9b15-509624372520:
+    count: 2
+    name: Natsukashi0281
+  8f1060f3-3154-4491-8bdc-9c1e0c5460ac:
+    count: 118
+    name: Sametako1211
+  e826cae7-45e8-48a8-9ec1-ca52915496e6:
+    count: 106
+    name: acane_rocket
+  f47671e4-6bbc-4e23-8d97-ae8025ee34fc:
+    count: 39
+    name: Esuda99
+  f101f26b-b333-459e-815b-6fafb8648aa9:
+    count: 2
+    name: pandak13
+  1933c220-0249-4f29-84a0-7e4588db646a:
+    count: 1
+    name: blu3archiv3
+  a7841450-5ba3-4da5-839f-7984732060a9:
+    count: 4
+    name: Skr_izari_ex
+  251b37b3-0776-45e5-a6cb-0f20153cae08:
+    count: 37
+    name: OCT_Show
+  05e63b50-33f4-475c-a593-029c856142de:
+    count: 1
+    name: Makina0430
+  6d0ab4b7-a227-44e7-9c6f-231d15598bcf:
+    count: 1
+    name: 8116Kotatsu
+  52bedd06-d9a4-438b-b835-b5774e91f932:
+    count: 6
+    name: migaky
+  3b9f5c98-3032-46e1-9b10-fb9f9139fa9c:
+    count: 6
+    name: kibidangoJR
+  3d845810-4444-47d7-bb0a-8b385c793880:
+    count: 14
+    name: sansetpipipi
+training-area:
+  pos1:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 78.32556153621115
+    y: -54.0
+    z: 26.69999998807907
+    pitch: 63.117325
+    yaw: -93.88266
+  pos2:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 111.69999998807907
+    y: -22.592154990995375
+    z: 3.300000011920929
+    pitch: 59.41786
+    yaw: 12.168701
+  enabled: true

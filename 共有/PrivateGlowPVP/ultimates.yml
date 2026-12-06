@@ -1,0 +1,59 @@
+# 体力・ダメージは体力値（2 = ハート1個）。時間は秒。
+# ロビーで /ultimatesreload。enabledで選択画面の表示を切替。
+enabled:
+  duel: true
+  sniper: true
+  slash: true
+  iai: true
+  oppression: true
+  predation: true
+  finale: true
+drops:
+  first-seconds: 360
+  interval-seconds: 240
+  sheep-count: 1
+  min-health-hearts: 10
+  max-health-hearts: 14
+  glowing-enabled: true
+  glow-color-interval-seconds: 0.5
+# マップ別の羊数は config.yml の maps.map1.ultimate-sheep-count 等で上書き。
+duel:
+  range-blocks: 12
+  size-blocks: 20
+  duration-seconds: 20
+sniper:
+  duration-seconds: 20
+  reload-seconds: 2
+  body-damage: 8
+  head-damage: 100
+  max-shots: 3.0
+slash:
+  width-blocks: 10
+  health-fraction: 0.4
+  speed-blocks-per-tick: 4
+iai:
+  charge-seconds: 0.6
+  width-blocks: 4
+  length-blocks: 8
+  damage: 16
+  launch-velocity: 0.9
+  post-landing-lock-seconds: 2.0
+oppression:
+  range-blocks: 20
+  half-angle-degrees: 45
+  duration-seconds: 35
+  slots: 4
+predation:
+  duration-seconds: 30
+  threshold-health: 2
+  gain-fraction: 0.25
+finale:
+  prepare-seconds: 2
+  # 0なら発射するまで時間制限なし。
+  duration-seconds: 0
+  inner-radius-blocks: 0.5
+  radius-blocks: 5
+  inner-damage: 18
+  outer-damage: 10
+  self-damage: 14
+  speed-blocks-per-tick: 1.5

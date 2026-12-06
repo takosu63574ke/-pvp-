@@ -1,0 +1,239 @@
+8f1060f3-3154-4491-8bdc-9c1e0c5460ac:
+  items:
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4790
+    id: minecraft:written_book
+    count: 1
+    components:
+      minecraft:written_book_content: '{author:"Sametako1210",pages:[{raw:{color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map1"},color:"dark_green",text:"[ map1 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map2"},color:"dark_green",text:"[ map2 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map3"},color:"dark_green",text:"[ map3 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map4"},color:"gray",text:"[ map4 未登録 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map5"},color:"gray",text:"[ map5 未登録 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        start"},color:"red",text:"\n[ ゲーム開始 ]"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        debugstart"},color:"dark_purple",text:"\n[ デバッグ開始 ]"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        randomroles on"},color:"dark_green",text:"\n役職ランダム [ON] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        randomroles off"},color:"red",text:"[OFF] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        randomroles"},color:"blue",text:"[確認]"}],text:"マップを選択\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        joinall"},color:"green",text:"[ 全員を参加者にする ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        list"},color:"aqua",text:"[ 登録マップ一覧 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/function
+        pvp:admin/give_items"},color:"dark_purple",text:"[ 全アイテムを取得 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        resetwins"},color:"yellow",text:"[ 優勝回数をリセット ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        stop"},color:"red",text:"[ ゲームを終了 ]\n\n"},{bold:0b,color:"black",text:"map1からmap10まで本から操作できます。"}],text:"運営用アイテム\n\n"}},{raw:{color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map6"},color:"gray",text:"[ map6 未登録 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map7"},color:"gray",text:"[ map7 未登録 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map8"},color:"gray",text:"[ map8 未登録 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map9"},color:"gray",text:"[ map9 未登録 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map10"},color:"gray",text:"[ map10 未登録 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        start"},color:"red",text:"\n[ ゲーム開始 ]"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        debugstart"},color:"dark_purple",text:"\n[ デバッグ開始 ]"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        randomroles on"},color:"dark_green",text:"\n役職ランダム [ON] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        randomroles off"},color:"red",text:"[OFF] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        randomroles"},color:"blue",text:"[確認]"}],text:"マップを選択\n\n"}},{raw:{color:"black",extra:[{bold:1b,color:"dark_blue",text:"ワールド導入\n"},{color:"black",text:"1.
+        サーバーをstop\n2. ワールドをコピー\n3. level-nameを合わせる\n4. サーバーを起動\n\nこの作業はゲーム外で行います。"}],text:"PVP運営ガイド\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        pos1"},color:"green",text:"[ pos1を設定 ]\n"},{bold:0b,color:"black",text:"一方の角でクリック\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        pos2"},color:"green",text:"[ pos2を設定 ]\n"},{bold:0b,color:"black",text:"反対側の角でクリック\n\n次ページから保存先を選択"}],text:"マップ範囲の登録\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        save map1"},color:"gold",text:"[ 範囲を保存 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        addchest map1"},color:"green",text:"[ チェスト追加 ]\n\n"},{bold:0b,color:"black",text:"補充間隔\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map1 60"},color:"aqua",text:"[ 60秒 ] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map1 120"},color:"aqua",text:"[ 120秒 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map1 180"},color:"aqua",text:"[ 180秒 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map1"},color:"green",text:"[ このマップを選択 ]"}],text:"map1 の操作\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map1 300"},color:"green",text:"[ 5分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map1 600"},color:"green",text:"[ 10分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map1 900"},color:"gold",text:"[ 15分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map1 1200"},color:"red",text:"[ 20分 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map1"},color:"dark_purple",text:"[ 中心へTP ]"}],text:"map1 制限時間\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        save map2"},color:"gold",text:"[ 範囲を保存 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        addchest map2"},color:"green",text:"[ チェスト追加 ]\n\n"},{bold:0b,color:"black",text:"補充間隔\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map2 60"},color:"aqua",text:"[ 60秒 ] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map2 120"},color:"aqua",text:"[ 120秒 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map2 180"},color:"aqua",text:"[ 180秒 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map2"},color:"green",text:"[ このマップを選択 ]"}],text:"map2 の操作\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map2 300"},color:"green",text:"[ 5分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map2 600"},color:"green",text:"[ 10分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map2 900"},color:"gold",text:"[ 15分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map2 1200"},color:"red",text:"[ 20分 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map2"},color:"dark_purple",text:"[ 中心へTP ]"}],text:"map2 制限時間\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        save map3"},color:"gold",text:"[ 範囲を保存 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        addchest map3"},color:"green",text:"[ チェスト追加 ]\n\n"},{bold:0b,color:"black",text:"補充間隔\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map3 60"},color:"aqua",text:"[ 60秒 ] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map3 120"},color:"aqua",text:"[ 120秒 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map3 180"},color:"aqua",text:"[ 180秒 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map3"},color:"green",text:"[ このマップを選択 ]"}],text:"map3 の操作\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map3 300"},color:"green",text:"[ 5分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map3 600"},color:"green",text:"[ 10分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map3 900"},color:"gold",text:"[ 15分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map3 1200"},color:"red",text:"[ 20分 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map3"},color:"dark_purple",text:"[ 中心へTP ]"}],text:"map3 制限時間\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        save map4"},color:"gold",text:"[ 範囲を保存 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        addchest map4"},color:"green",text:"[ チェスト追加 ]\n\n"},{bold:0b,color:"black",text:"補充間隔\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map4 60"},color:"aqua",text:"[ 60秒 ] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map4 120"},color:"aqua",text:"[ 120秒 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map4 180"},color:"aqua",text:"[ 180秒 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map4"},color:"green",text:"[ このマップを選択 ]"}],text:"map4 の操作\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map4 300"},color:"green",text:"[ 5分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map4 600"},color:"green",text:"[ 10分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map4 900"},color:"gold",text:"[ 15分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map4 1200"},color:"red",text:"[ 20分 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map4"},color:"dark_purple",text:"[ 中心へTP ]"}],text:"map4 制限時間\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        save map5"},color:"gold",text:"[ 範囲を保存 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        addchest map5"},color:"green",text:"[ チェスト追加 ]\n\n"},{bold:0b,color:"black",text:"補充間隔\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map5 60"},color:"aqua",text:"[ 60秒 ] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map5 120"},color:"aqua",text:"[ 120秒 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map5 180"},color:"aqua",text:"[ 180秒 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map5"},color:"green",text:"[ このマップを選択 ]"}],text:"map5 の操作\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map5 300"},color:"green",text:"[ 5分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map5 600"},color:"green",text:"[ 10分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map5 900"},color:"gold",text:"[ 15分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map5 1200"},color:"red",text:"[ 20分 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map5"},color:"dark_purple",text:"[ 中心へTP ]"}],text:"map5 制限時間\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        save map6"},color:"gold",text:"[ 範囲を保存 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        addchest map6"},color:"green",text:"[ チェスト追加 ]\n\n"},{bold:0b,color:"black",text:"補充間隔\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map6 60"},color:"aqua",text:"[ 60秒 ] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map6 120"},color:"aqua",text:"[ 120秒 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map6 180"},color:"aqua",text:"[ 180秒 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map6"},color:"green",text:"[ このマップを選択 ]"}],text:"map6 の操作\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map6 300"},color:"green",text:"[ 5分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map6 600"},color:"green",text:"[ 10分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map6 900"},color:"gold",text:"[ 15分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map6 1200"},color:"red",text:"[ 20分 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map6"},color:"dark_purple",text:"[ 中心へTP ]"}],text:"map6 制限時間\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        save map7"},color:"gold",text:"[ 範囲を保存 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        addchest map7"},color:"green",text:"[ チェスト追加 ]\n\n"},{bold:0b,color:"black",text:"補充間隔\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map7 60"},color:"aqua",text:"[ 60秒 ] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map7 120"},color:"aqua",text:"[ 120秒 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map7 180"},color:"aqua",text:"[ 180秒 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map7"},color:"green",text:"[ このマップを選択 ]"}],text:"map7 の操作\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map7 300"},color:"green",text:"[ 5分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map7 600"},color:"green",text:"[ 10分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map7 900"},color:"gold",text:"[ 15分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map7 1200"},color:"red",text:"[ 20分 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map7"},color:"dark_purple",text:"[ 中心へTP ]"}],text:"map7 制限時間\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        save map8"},color:"gold",text:"[ 範囲を保存 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        addchest map8"},color:"green",text:"[ チェスト追加 ]\n\n"},{bold:0b,color:"black",text:"補充間隔\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map8 60"},color:"aqua",text:"[ 60秒 ] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map8 120"},color:"aqua",text:"[ 120秒 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map8 180"},color:"aqua",text:"[ 180秒 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map8"},color:"green",text:"[ このマップを選択 ]"}],text:"map8 の操作\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map8 300"},color:"green",text:"[ 5分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map8 600"},color:"green",text:"[ 10分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map8 900"},color:"gold",text:"[ 15分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map8 1200"},color:"red",text:"[ 20分 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map8"},color:"dark_purple",text:"[ 中心へTP ]"}],text:"map8 制限時間\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        save map9"},color:"gold",text:"[ 範囲を保存 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        addchest map9"},color:"green",text:"[ チェスト追加 ]\n\n"},{bold:0b,color:"black",text:"補充間隔\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map9 60"},color:"aqua",text:"[ 60秒 ] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map9 120"},color:"aqua",text:"[ 120秒 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map9 180"},color:"aqua",text:"[ 180秒 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map9"},color:"green",text:"[ このマップを選択 ]"}],text:"map9 の操作\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map9 300"},color:"green",text:"[ 5分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map9 600"},color:"green",text:"[ 10分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map9 900"},color:"gold",text:"[ 15分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map9 1200"},color:"red",text:"[ 20分 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map9"},color:"dark_purple",text:"[ 中心へTP ]"}],text:"map9 制限時間\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        save map10"},color:"gold",text:"[ 範囲を保存 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        addchest map10"},color:"green",text:"[ チェスト追加 ]\n\n"},{bold:0b,color:"black",text:"補充間隔\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map10 60"},color:"aqua",text:"[ 60秒 ] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map10 120"},color:"aqua",text:"[ 120秒 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        interval map10 180"},color:"aqua",text:"[ 180秒 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        select map10"},color:"green",text:"[ このマップを選択 ]"}],text:"map10 の操作\n\n"}},{raw:{bold:1b,color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map10 300"},color:"green",text:"[ 5分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map10 600"},color:"green",text:"[ 10分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map10 900"},color:"gold",text:"[ 15分 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        time map10 1200"},color:"red",text:"[ 20分 ]\n\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map10"},color:"dark_purple",text:"[ 中心へTP ]"}],text:"map10 制限時間\n\n"}},{raw:{extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        training pos1"},color:"green",text:"[ 1点目 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        training pos2"},color:"green",text:"[ 2点目 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        training save"},color:"gold",text:"[ 範囲を保存 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        training off"},color:"red",text:"[ 訓練場を無効化 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        trainingitem"},color:"blue",text:"[ ダミー設置ツール ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        dummymove on"},color:"green",text:"狙ったダミー [動く] "},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        dummymove off"},color:"red",text:"[静止]"}],text:"訓練場の設定\n高さを含む2点を登録\n\n"}},{raw:{color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map1"},color:"dark_purple",text:"[ map1 中心 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map2"},color:"dark_purple",text:"[ map2 中心 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map3"},color:"dark_purple",text:"[ map3 中心 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map4"},color:"gray",text:"[ map4 中心 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map5"},color:"gray",text:"[ map5 中心 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map6"},color:"gray",text:"[ map6 中心 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map7"},color:"gray",text:"[ map7 中心 ]\n"}],text:"マップ中心へTP\n（ロビー中・自分のみ）\n\n"}},{raw:{color:"dark_blue",extra:[{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map8"},color:"gray",text:"[ map8 中心 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map9"},color:"gray",text:"[ map9 中心 ]\n"},{bold:1b,click_event:{action:"run_command",command:"/pvpgame
+        maptp map10"},color:"gray",text:"[ map10 中心 ]\n"}],text:"マップ中心へTP\n（ロビー中・自分のみ）\n\n"}}],title:{raw:"PVP運営ガイド"}}'
+    schema_version: 1
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4790
+    id: minecraft:arrow
+    count: 1
+    schema_version: 1
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4790
+    id: minecraft:purple_shulker_box
+    count: 1
+    components:
+      minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"右クリックで選択画面を開く",underlined:0b}],text:""},{extra:[{bold:0b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"役職・パークの設定／ウルトの説明",underlined:0b}],text:""}]'
+      minecraft:custom_name: '{extra:[{bold:0b,color:"light_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"役職・パーク設定",underlined:0b}],text:""}'
+      minecraft:custom_data: '{PublicBukkitValues:{"privateglowpvp:skill_selector":1b}}'
+    schema_version: 1
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  cursor:
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4790
+    schema_version: 1
+    id: minecraft:air
+  health: 20.0
+  absorption: 0.0
+  max-health: 20.0
+  max-absorption: 0.0
+  food: 20
+  saturation: 20.0
+  mode: ADVENTURE
+  exhaustion: 0.0
+  slot: 4
+  fire: -20
+  freeze: 0
+  walk: 0.2
+  fly: 0.1
+  allow-flight: false
+  flying: false
+  effects: []

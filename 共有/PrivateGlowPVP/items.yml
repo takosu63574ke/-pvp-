@@ -1,0 +1,176 @@
+# アイテム数値設定。ダメージ・回復量は体力値（2 = ハート1個）。
+# level は表示上のレベル（1がI）。secondsは秒、effect-ticksは1/20秒。
+# 変更後 /pvpgame itemsreload → 生成ZIPをデータパックへ差し替え /minecraft:reload。
+dark-ball:
+  # 0～3600
+  blindness-seconds: 5
+blindness-dust:
+  # 0～3600
+  duration-seconds: 5
+  # 0.1～100
+  radius-blocks: 8
+  # 0.05～3600
+  cooldown-seconds: 15
+magic-smoke:
+  # 0～3600
+  duration-seconds: 5
+  # 0.05～3600
+  cooldown-seconds: 15
+  # 0.1～100
+  sound-radius-blocks: 10
+  # 0～1000（整数）
+  particle-count: 240
+sniper-rifle:
+  # 0.05～3600
+  reload-seconds: 3
+  # 1～64（整数）
+  arrow-cost: 3
+  # 1～200
+  range-blocks: 100
+  # 0～1000
+  body-damage: 16
+  # 0～1000
+  headshot-damage: 100
+tracking-lantern:
+  # 1～200
+  range-blocks: 200
+  # 0.05～3600
+  duration-seconds: 3
+  # 1～3600（整数）
+  self-slowness-seconds: 3
+  # 1～255（整数）
+  self-slowness-level: 11
+  # 0.05～3600
+  self-blindness-seconds: 5
+freeze-gun:
+  # 0.05～3600
+  duration-seconds: 5
+  # 1～20（整数）
+  radius-blocks: 3
+  # 1～255（整数）
+  slowness-level: 5
+  # 0～3600
+  cooldown-seconds: 0.5
+simple-barricade:
+  # 0.05～3600
+  duration-seconds: 5.25
+  # 1～100（整数）
+  max-hits: 3
+real-stopwatch:
+  # 0.1～50
+  radius-blocks: 8
+  # 0.05～3600
+  duration-seconds: 6
+jump-bed:
+  # 0.05～3600
+  duration-seconds: 8
+  # 1～100（整数）
+  uses: 3
+  # 0.1～5
+  horizontal-speed: 2.2
+  # 0.1～5
+  vertical-speed: 1
+  # 0～3600
+  cooldown-seconds: 5
+binding-chain:
+  # 0.1～100
+  range-blocks: 8
+  # 0.05～3600
+  duration-seconds: 5
+shield-battery:
+  # 0.05～3600
+  charge-seconds: 3
+  # 0～1
+  walk-speed: 0.08
+  # 1～10（整数）
+  max-level: 2
+flash:
+  # 0.1～100
+  range-blocks: 8
+  # 0～3600
+  cooldown-seconds: 30
+bandage:
+  # 0～1000
+  heal-health: 6
+  # 1～100（整数）
+  uses: 3
+  # 0～3600
+  cooldown-seconds: 15
+  # 0.05～60
+  consume-seconds: 0.5
+sticky-trap:
+  # 0～3600
+  cooldown-seconds: 15
+  # 0.05～3600
+  duration-seconds: 3
+  # 0.1～20
+  radius-blocks: 5
+  # 1～255（整数）
+  slowness-level: 4
+  # 1～100（整数）
+  uses: 2
+  # 1～50（整数）
+  max-placed: 2
+ricochet-glass:
+  # 1～100（整数）
+  uses: 3
+  # 0～3600
+  cooldown-seconds: 0
+  # 0～1000
+  explosion-damage: 2
+  # 0.1～20
+  explosion-radius-blocks: 1
+  # 0.05～30
+  lifetime-seconds: 4
+  hit-immunity-seconds: 0.8
+quick-glass:
+  # 1～100（整数）
+  uses: 3
+  # 0～3600
+  cooldown-seconds: 5
+  # 0～1000
+  damage: 6
+large-glass:
+  # 1～100（整数）
+  uses: 3
+  # 0～3600
+  cooldown-seconds: 0
+hookshot:
+  # 1～100（整数）
+  uses: 1
+  # 0～3600
+  cooldown-seconds: 0
+shockwave:
+  # 1～100（整数）
+  uses: 3
+  # 0～3600
+  cooldown-seconds: 10
+  # 0～1000
+  damage: 6
+  # 0.5～100
+  range-blocks: 15
+  # 0.05～60
+  charge-seconds: 2
+double-jump:
+  # 0.05～3600
+  cooldown-seconds: 0.5
+  # 1～255（整数）
+  levitation-level: 31
+  # 1～200（整数）
+  effect-ticks: 8
+speed-medicine:
+  # 1～3600（整数）
+  duration-seconds: 5
+  # 1～255（整数）
+  level: 4
+jump-medicine:
+  # 1～3600（整数）
+  duration-seconds: 5
+  # 1～255（整数）
+  level: 16
+teleport-box:
+  # 0～200
+  minimum-range-blocks: 5
+  # 1～200
+  range-blocks: 100
+bow-controls-revision: 1

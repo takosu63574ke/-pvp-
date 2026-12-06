@@ -1,0 +1,102 @@
+dummies:
+  07ad4653-88c0-436c-ac39-5f79fa190c69:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 110.5
+    y: -43.0
+    z: 4.5
+    pitch: 0.0
+    yaw: 80.767944
+  bb3bb941-6704-451f-952e-6ccb6beee602:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 108.5
+    y: -43.0
+    z: 9.5
+    pitch: 0.0
+    yaw: 101.23938
+  09538c54-85ad-4f9a-8677-dd3c1807fff6:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 110.5
+    y: -43.0
+    z: 15.5
+    pitch: 0.0
+    yaw: 117.02417
+  09f8288a-15f3-48b9-b5c6-10c5a0dc54bd:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 108.5
+    y: -43.0
+    z: 20.5
+    pitch: 0.0
+    yaw: 171.2821
+  7a34c239-83c1-4007-8cbc-2db4e1526ef6:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 109.5
+    y: -43.0
+    z: 25.5
+    pitch: 0.0
+    yaw: 117.026
+  901fda01-bd1a-46a5-9ca2-f18089f034e3:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 110.5
+    y: -50.0
+    z: 4.5
+    pitch: 0.0
+    yaw: 91.86792
+  23d16e8e-4ec0-4283-8e12-22c0d05ca022:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 109.5
+    y: -50.0
+    z: 7.5
+    pitch: 0.0
+    yaw: 133.54956
+  599836ec-a159-4430-ac45-5ea74dca63d9:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 110.5
+    y: -50.0
+    z: 12.5
+    pitch: 0.0
+    yaw: 118.01196
+  585918e6-76ef-461c-bdaf-a7ffbc64d4a0:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 108.5
+    y: -50.0
+    z: 15.5
+    pitch: 0.0
+    yaw: 175.9701
+  1bb8b043-ec03-461d-b370-ab9546f3eaba:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 109.5
+    y: -50.0
+    z: 20.5
+    pitch: 0.0
+    yaw: 153.52734
+  ccdc55b3-512c-4bd4-876c-2692c1ae8ea9:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 107.5
+    y: -50.0
+    z: 24.5
+    pitch: 0.0
+    yaw: 210.99194
+  6c04feaa-b68e-420d-813f-6f6fca309bb9:
+    ==: org.bukkit.Location
+    world_key: minecraft:overworld
+    x: 108.5
+    y: -54.0
+    z: 19.5
+    pitch: 0.0
+    yaw: 119.40964
+motion:
+  6c04feaa-b68e-420d-813f-6f6fca309bb9:
+    enabled: true
+    range-blocks: 32.0
+    speed-blocks-per-tick: 1.0

@@ -1,0 +1,87 @@
+# ケアパケとウルトを別々に切り替えます。ロビーで /carepackreload 後、次の試合から反映。
+enabled: true
+ultimates-enabled: true
+first-seconds: 180
+interval-seconds: 180
+count: 2
+height-blocks: 30
+fall-blocks-per-tick: 0.08
+lifetime-seconds: 240
+open-range-blocks: 4.5
+arrows-min: 16
+arrows-max: 32
+item-rolls: 1
+# マップ名を追加して上記項目を上書きできます。指定のない項目は共通値を利用。
+maps:
+  map1: {}
+  map2: {}
+# weight:0 の商品は抽選されません。通常チェスト・ショップには追加しません。
+items:
+  kingslayer:
+    weight: 1
+    bow-speed-percent: 80
+    damage-hearts: 1
+    bonus-hearts: 1
+    shots: 5
+  elevator:
+    weight: 1
+    jump-level: 15
+    duration-seconds: 3
+  airstrike:
+    weight: 1
+    radius-blocks: 8
+    delay-seconds: 5
+    damage: 16
+  perfume:
+    weight: 1
+    return-seconds: 7
+  emp:
+    weight: 1
+    radius-blocks: 5
+    duration-seconds: 16
+  goggles:
+    weight: 1
+    trap-view-range-blocks: 64
+  rocket:
+    weight: 1
+    fuel-seconds: 4
+    rise-speed: 0.35
+    horizontal-speed: 0.5
+    air-control: 0.35
+    normal-horizontal-movement-enabled: true
+  illusion:
+    weight: 1
+    clone-seconds: 5
+    invisible-seconds: 5
+    run-speed: 0.3
+  horn:
+    weight: 1
+    radius-blocks: 30
+    stop-seconds: 1
+    resistance-level: 2
+    uses: 3
+    cooldown-seconds: 15
+  prosthetic:
+    weight: 1
+  lightning:
+    weight: 1
+    max-speed-percent: 50
+    ramp-seconds: 5
+  radio:
+    weight: 1
+    reveal-seconds: 3
+  career:
+    weight: 1
+  rescue:
+    weight: 1
+    charge-seconds: 5
+    charge-walk-speed: 0.08
+  rifle:
+    weight: 1
+    minimum-range-blocks: 30
+    range-blocks: 100
+    damage: 6
+    shots: 3
+    bow-speed-percent: 0
+schema-version: 3
+potion-count: 2

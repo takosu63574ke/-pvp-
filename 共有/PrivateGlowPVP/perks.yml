@@ -1,0 +1,156 @@
+smart-landing:
+  enabled: true
+  minimum-height-blocks: 5
+  speed-duration-seconds: 5
+sticky-fingers:
+  enabled: true
+  charge-seconds: 1.5
+good-breathing:
+  enabled: true
+  still-seconds: 5
+wild-instinct:
+  enabled: true
+  radius-blocks: 60
+  glow-seconds: 3
+starting-dash:
+  enabled: true
+  extra-seconds: 10
+wind-child:
+  enabled: true
+  bow-bonus-per-level-percent: 10
+grudge:
+  enabled: true
+  minimum-range-blocks: 30
+  glow-seconds: 15
+recycle:
+  enabled: true
+  cooldown-seconds: 4
+sniper-eye:
+  enabled: true
+  minimum-range-blocks: 30
+  glow-seconds: 8
+nice-shot:
+  enabled: true
+  minimum-range-blocks: 40
+  duration-seconds: 20
+  speed-level: 3
+  bow-bonus-percent: 30
+frugal:
+  enabled: true
+  chance-percent: 45
+hate-control:
+  enabled: true
+  radius-blocks: 15
+  minimum-enemies: 2
+  jump-level: 15
+arrow-magic:
+  enabled: true
+prepared:
+  enabled: true
+  width-blocks: 2
+  height-blocks: 2
+  duration-seconds: 5
+  durability-hits: 2
+  cooldown-seconds: 150
+graceful-escape:
+  enabled: true
+  maximum-health-hearts: 2
+  punch-level: 15
+surprise-box:
+  enabled: true
+  chance-percent: 20
+  duration-seconds: 10
+  speed-level: 3
+  bow-bonus-percent: 10
+feather-pro:
+  enabled: true
+  fall-speed-multiplier: 1.5
+misdirection:
+  enabled: true
+  speed-level: 1
+  speed-seconds: 5
+  linger-seconds: 3
+  walking-blocks-per-tick: 0.12
+  spawn-delay-seconds: 5
+  sprint-blocks-per-tick: 0.28
+  jump-strength: 0.42
+  attacker-blindness-seconds: 3
+smell:
+  enabled: true
+  radius-blocks: 45
+chest-reveal:
+  enabled: true
+  radius-blocks: 45
+  interval-seconds: 45
+  duration-seconds: 3
+quick-hands:
+  enabled: true
+  bow-bonus-percent: 20
+  duration-seconds: 5
+  cooldown-seconds: 10
+lightweight:
+  enabled: true
+  bow-walk-bonus-percent: 15
+scavenge:
+  enabled: true
+  heal-hearts: 2
+  cooldown-seconds: 90
+electric:
+  enabled: true
+  window-seconds: 3
+  required-hits: 3
+  bonus-damage: 2
+  cooldown-seconds: 30
+hidden-shuriken:
+  enabled: true
+  damage: 3
+  spread-degrees: 12
+stranded-threat:
+  enabled: true
+  maximum-hunger-icons: 5
+  radius-blocks: 60
+potion-preparation:
+  enabled: true
+overfocus:
+  enabled: true
+  resistance-level: 2
+trap-manual:
+  enabled: true
+  hits: 1
+  glow-seconds: 3
+bring-in:
+  enabled: true
+  delay-seconds: 10
+  arrows: 10
+spoiled:
+  enabled: true
+  hit-reduction: 1
+breakfall:
+  enabled: true
+postpone:
+  enabled: true
+acrobat:
+  enabled: true
+  extra-height-blocks: 1
+mind-over-matter:
+  enabled: true
+  decay-multiplier: 2
+no-whining:
+  enabled: true
+  slowness-level: 1
+  drink-bonus-percent: 30
+  bow-bonus-percent: 15
+usurp:
+  enabled: true
+  arrows: 10
+  items: 2
+tailwind:
+  enabled: true
+  health-fraction: 0.4
+  speed-level: 1
+  duration-seconds: 8
+  cooldown-seconds: 60
+tenacity:
+  enabled: true
+  required-hits: 3
+  glow-seconds: 3

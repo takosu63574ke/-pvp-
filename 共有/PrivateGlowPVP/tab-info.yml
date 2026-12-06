@@ -1,0 +1,186 @@
+# Tabの中央のプレイヤー一覧は変更しません。
+enabled: true
+header: '&6弓PVP &7| &f{player}\n&b役職: {role} &7／ &aパーク: {perk}'
+show-cooldowns: true
+show-status: true
+# 各説明の最大行数（長い説明はこの行数で省略）
+max-description-lines: 4
+max-status-lines: 4
+# {auto} は現在の役職・パーク設定から説明を自動生成します。
+# 自由な文章のリストに置き換え可能。 [] にするとその説明は非表示です。
+roles:
+  HIGH:
+  - '{auto}'
+  TELEPORT:
+  - '{auto}'
+  GUN:
+  - '{auto}'
+  ENCHANT:
+  - '{auto}'
+  HEAL:
+  - '{auto}'
+  SNIPER:
+  - '{auto}'
+  SONAR:
+  - '{auto}'
+  APPRAISER:
+  - '{auto}'
+  THIEF:
+  - '{auto}'
+  MAGIC:
+  - '{auto}'
+  MERCHANT:
+  - '{auto}'
+  BERSERKER:
+  - '{auto}'
+  STUNT:
+  - '{auto}'
+  GLUTTON:
+  - '{auto}'
+  RIPPER:
+  - '{auto}'
+  TRAPPER:
+  - '{auto}'
+  BOMBER:
+  - '{auto}'
+  TARZAN:
+  - '{auto}'
+  HAWK:
+  - '{auto}'
+  COLLECTOR:
+  - '{auto}'
+  UNDEAD:
+  - '{auto}'
+  LASER:
+  - '{auto}'
+  ESKIMO:
+  - '{auto}'
+  HACKER:
+  - '{auto}'
+  YETI:
+  - '{auto}'
+  MINDS_EYE:
+  - '{auto}'
+  GAMBLER:
+  - '{auto}'
+  IMPOSTOR:
+  - '{auto}'
+  CROW:
+  - '{auto}'
+  TACKLER:
+  - '{auto}'
+  ECHO:
+  - '{auto}'
+  NAUTILUS:
+  - '{auto}'
+  GUARD:
+  - '{auto}'
+  RUSH:
+  - '{auto}'
+  SHOTGUN:
+  - '{auto}'
+  RELOADER:
+  - '{auto}'
+  CHAIN:
+  - '{auto}'
+  GLACIER:
+  - '{auto}'
+  SCIENTIST:
+  - '{auto}'
+  TRAVELER:
+  - '{auto}'
+  CATALYST:
+  - '{auto}'
+  TRICKSTER:
+  - '{auto}'
+  SWAPPER:
+  - '{auto}'
+  NINJA:
+  - '{auto}'
+  ASSASSIN:
+  - '{auto}'
+  MECHANIC:
+  - '{auto}'
+  SEEKER:
+  - '{auto}'
+  CHAMELEON:
+  - '{auto}'
+  NECROMANCER:
+  - '{auto}'
+perks:
+  smart-landing:
+  - '{auto}'
+  sticky-fingers:
+  - '{auto}'
+  good-breathing:
+  - '{auto}'
+  wild-instinct:
+  - '{auto}'
+  starting-dash:
+  - '{auto}'
+  wind-child:
+  - '{auto}'
+  grudge:
+  - '{auto}'
+  recycle:
+  - '{auto}'
+  sniper-eye:
+  - '{auto}'
+  nice-shot:
+  - '{auto}'
+  frugal:
+  - '{auto}'
+  hate-control:
+  - '{auto}'
+  arrow-magic:
+  - '{auto}'
+  prepared:
+  - '{auto}'
+  graceful-escape:
+  - '{auto}'
+  surprise-box:
+  - '{auto}'
+  feather-pro:
+  - '{auto}'
+  misdirection:
+  - '{auto}'
+  smell:
+  - '{auto}'
+  quick-hands:
+  - '{auto}'
+  lightweight:
+  - '{auto}'
+  scavenge:
+  - '{auto}'
+  electric:
+  - '{auto}'
+  hidden-shuriken:
+  - '{auto}'
+  stranded-threat:
+  - '{auto}'
+  potion-preparation:
+  - '{auto}'
+  overfocus:
+  - '{auto}'
+  trap-manual:
+  - '{auto}'
+  bring-in:
+  - '{auto}'
+  spoiled:
+  - '{auto}'
+  breakfall:
+  - '{auto}'
+  postpone:
+  - '{auto}'
+  acrobat:
+  - '{auto}'
+  mind-over-matter:
+  - '{auto}'
+  no-whining:
+  - '{auto}'
+  usurp:
+  - '{auto}'
+  tailwind:
+  - '{auto}'
+  tenacity:
+  - '{auto}'
